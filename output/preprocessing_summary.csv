@@ -1,0 +1,8 @@
+"Tahapan","Jumlah_Reads","Retensi_pct"
+"Raw Reads",1867581,100
+"Filtering",1598099,85.57
+"Denoising R1",1448246,77.55
+"Denoising R2",1488174,79.68
+"Merging",1226239,65.66
+"Length Filtering",1225584,65.62
+"Non-chimera",1166237,62.45

@@ -1,0 +1,7 @@
+"Fire","Depth","Phylum","Phylum_pct","Taksonomi","Taksonomi_pct"
+"Control","0_5","Proteobacteria",31.8351797615186,"uncl. Xanthobacteraceae (Family)",13.9341172488766
+"Burned","0_5","Proteobacteria",34.8037412763175,"uncl. Xanthobacteraceae (Family)",13.9361115017027
+"Control","35_40","Acidobacteriota",32.1075823144098,"uncl. Xanthobacteraceae (Family)",11.0240450460509
+"Burned","35_40","Acidobacteriota",28.6275377713773,"uncl. Subgroup 13 (Order)",15.8463368315216
+"Control","95_100","Proteobacteria",34.9860550218232,"uncl. Xanthobacteraceae (Family)",11.1661336117584
+"Burned","95_100","Crenarchaeota",32.4543103150256,"uncl. Bathyarchaeia (Class)",30.8655058398005

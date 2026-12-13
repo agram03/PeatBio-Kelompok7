@@ -1,0 +1,14 @@
+"Parameter","Nilai"
+"truncLen R1",250
+"truncLen R2",200
+"trimLeft R1",19
+"trimLeft R2",20
+"Panjang akhir R1",231
+"Panjang akhir R2",180
+"maxN",0
+"maxEE R1",2
+"maxEE R2",2
+"truncQ",2
+"rm.phix",1
+"compress",1
+"multithread",0

@@ -1,0 +1,18 @@
+"Key","Nama","Rank","Phylum","Jumlah_ASV","Burned","Control"
+"Bacteria;Acidobacteriota;Acidobacteriae;Acidobacteriales","uncl. Acidobacteriales (Order)","Order","Acidobacteriota",6,0,6
+"Archaea;Crenarchaeota;Bathyarchaeia","uncl. Bathyarchaeia (Class)","Class","Crenarchaeota",3,3,0
+"Archaea;Thermoplasmatota;Thermoplasmata","uncl. Thermoplasmata (Class)","Class","Thermoplasmatota",3,0,3
+"Bacteria;Actinobacteriota;Actinobacteria;Frankiales;Acidothermaceae;Acidothermus","Acidothermus","Genus","Actinobacteriota",3,0,3
+"Bacteria;Proteobacteria;Alphaproteobacteria;Rhizobiales;Beijerinckiaceae;Methylovirgula","Methylovirgula","Genus","Proteobacteria",3,0,3
+"Bacteria;Acidobacteriota;Acidobacteriae;Subgroup 13","uncl. Subgroup 13 (Order)","Order","Acidobacteriota",2,1,1
+"Bacteria;Proteobacteria;Alphaproteobacteria;Elsterales","uncl. Elsterales (Order)","Order","Proteobacteria",2,0,2
+"Archaea;Crenarchaeota;Nitrososphaeria;Group 1.1c","uncl. Group 1.1c (Order)","Order","Crenarchaeota",1,0,1
+"Archaea;Crenarchaeota;Nitrososphaeria;Nitrosotaleales;Nitrosotaleaceae","uncl. Nitrosotaleaceae (Family)","Family","Crenarchaeota",1,0,1
+"Bacteria;Acidobacteriota;Acidobacteriae;Subgroup 2","uncl. Subgroup 2 (Order)","Order","Acidobacteriota",1,0,1
+"Bacteria;Planctomycetota;Planctomycetes;Isosphaerales;Isosphaeraceae","uncl. Isosphaeraceae (Family)","Family","Planctomycetota",1,0,1
+"Bacteria;Planctomycetota;Planctomycetes;Isosphaerales;Isosphaeraceae;Aquisphaera","Aquisphaera","Genus","Planctomycetota",1,1,0
+"Bacteria;Proteobacteria;Alphaproteobacteria;Acetobacterales;Acetobacteraceae;Acidicaldus","Acidicaldus","Genus","Proteobacteria",1,0,1
+"Bacteria;Proteobacteria;Alphaproteobacteria;Rhizobiales;Beijerinckiaceae;Methylocystis","Methylocystis","Genus","Proteobacteria",1,0,1
+"Bacteria;Verrucomicrobiota;Verrucomicrobiae;Pedosphaerales;Pedosphaeraceae;ADurb.Bin063-1","ADurb.Bin063-1","Genus","Verrucomicrobiota",1,1,0
+"Bacteria;Verrucomicrobiota;Verrucomicrobiae;Pedosphaerales;Pedosphaeraceae;ADurb.Bin118","ADurb.Bin118","Genus","Verrucomicrobiota",1,0,1
+"Bacteria;Verrucomicrobiota;Verrucomicrobiae;S-BQ2-57 soil group","uncl. S-BQ2-57 soil group (Order)","Order","Verrucomicrobiota",1,1,0

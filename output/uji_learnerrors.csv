@@ -1,0 +1,3 @@
+"Arah","Jumlah_file","Berhasil","Keterangan"
+"Forward",3,FALSE,"GAGAL: Error matrix is NULL."
+"Reverse",3,FALSE,"GAGAL: Error matrix is NULL."

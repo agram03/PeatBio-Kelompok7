@@ -1,0 +1,11 @@
+"Keterangan","Nilai"
+"Total pasangan reads awal",1867581
+"Total pasangan reads setelah filtering",1598099
+"Total pasangan reads dibuang",269482
+"Retensi keseluruhan (%)",85.5705321482709
+"Reads dibuang (%)",14.4294678517291
+"Rata-rata retensi sampel (%)",85.6407752732603
+"Median retensi sampel (%)",86.0553415957823
+"Retensi minimum (%)",80.073706175943
+"Retensi maksimum (%)",88.8036831882598
+"Standar deviasi retensi",1.93094694477527
