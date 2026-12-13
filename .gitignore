@@ -1,0 +1,11 @@
+data/raw_fastq/
+data/filtered_*/
+data/*.fa.gz
+reference/*.fa.gz
+output/cache_*/
+app/rsconnect/
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron
+*.part
